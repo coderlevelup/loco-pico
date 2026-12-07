@@ -4,3 +4,8 @@
 		remote-mac-address = "00005E005301";
 	};
 };
+
+
+&rng {
+	status = "disabled"; 
+};
